@@ -2,7 +2,7 @@
 
 Gradio web interface for the guarded Lakeview Public Library assistant from Workora Generative AI Tasks 5-7.
 
-- Demo video (2 min) 
+- Demo video (2 min):https://youtu.be/OrNmkR1cZsM?si=uANfikXc1GCZC1H- 
 - Hugging Face Space: Optional / not published
 - Model card: MODEL_CARD.md
 - Notebook: 2-app-starter.ipynb
