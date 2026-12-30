@@ -1,7 +1,7 @@
 ﻿# Model card: Lakeview Public Library help desk
 
 Written by: Tamaghna Chakraborty, 2026-12-30
-Video of the app working: PASTE_VIDEO_LINK_HERE
+
 Hugging Face Space: Optional / not published
 
 ## What the app does
