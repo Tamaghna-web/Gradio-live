@@ -1,6 +1,7 @@
 ﻿# Model card: Lakeview Public Library help desk
 
 Written by: Tamaghna Chakraborty, 2026-12-30
+video link:https://youtu.be/OrNmkR1cZsM?si=uANfikXc1GCZC1H- 
 
 Hugging Face Space: Optional / not published
 
